@@ -1,0 +1,3 @@
+admin;qwerty123
+danil;nure2026
+student;webdev
